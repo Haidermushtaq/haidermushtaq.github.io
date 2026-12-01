@@ -112,7 +112,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/haider-mushtaq-9b047b2b8",
     fiverr: "https://www.fiverr.com/watercolorworld",
     /** "/resume.pdf" in /public — leave "" to hide */
-    resume: "",
+    resume: "/resume.pdf",
   } satisfies Record<LinkKey, string>,
 
   projects: [
