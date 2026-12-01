@@ -159,6 +159,28 @@ export const profile = {
       github: "https://github.com/Haidermushtaq/axiom",
     },
     {
+      id: "connoisseur-companion",
+      title: "Connoisseur Companion",
+      tagline: "A local-LLM agent that recommends restaurants through MCP tools",
+      year: "2026",
+      context: "Capstone · IBM RAG and Agentic AI Professional Certificate",
+      problem:
+        "A chatbot that recommends restaurants from memory will make places up. It has to look things up in real data, and show which lookups it made.",
+      approach:
+        "A FastMCP server exposes California restaurant data as one resource and three tools: restaurant info, search by vibe, and reviews. A Gradio chat app runs a ReAct loop: it discovers the tools over MCP, binds them to the LLM with LangChain, then alternates between model and tool calls until it can answer. It runs fully local on Ollama Qwen 2.5 7B, or on watsonx Granite when a key is set. Built lab by lab, from structured extraction and multimodal RAG to multi-agent workflows.",
+      features: [
+        "FastMCP server with 1 resource and 3 tools",
+        "ReAct agent loop that shows each tool call in the chat",
+        "MCP client with roots and sampling callbacks",
+        "Multimodal RAG labs: ChromaDB with MiniLM + CLIP and score fusion",
+      ],
+      stack: ["FastMCP", "MCP", "LangChain", "Ollama", "watsonx", "Gradio", "ChromaDB", "Python"],
+      pipeline: ["User question", "LLM (ReAct)", "Tool call", "MCP server", "Tool result", "Answer"],
+      result: { label: "capstone score", value: "60 / 60" },
+      credit: "IBM RAG and Agentic AI Professional Certificate · Coursera",
+      github: "https://github.com/Haidermushtaq/connoisseur-companion",
+    },
+    {
       id: "irrigation",
       title: "Vision-Guided Irrigation",
       tagline: "Computer vision feeding agent-based irrigation decisions",
