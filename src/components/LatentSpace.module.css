@@ -1,0 +1,246 @@
+.wrap {
+  row-gap: 48px;
+  align-items: start;
+}
+.plotCol {
+  grid-column: 1 / span 8;
+}
+.plot {
+  position: relative;
+  aspect-ratio: 1 / 0.82;
+  border: 1px solid var(--ink);
+  background-image: linear-gradient(var(--rule-2) 1px, transparent 1px),
+    linear-gradient(90deg, var(--rule-2) 1px, transparent 1px);
+  background-size: 10% 12.2%;
+  background-position: -1px -1px;
+  cursor: crosshair;
+  overflow: hidden;
+}
+.axes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.axes line {
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.axes .edge {
+  stroke: var(--signal);
+  stroke-width: 1.25;
+  stroke-dasharray: 4 3;
+}
+.cluster {
+  position: absolute;
+  translate: -50% -50%;
+  font-style: italic;
+  font-size: clamp(0.95rem, 1.5vw, 1.4rem);
+  color: var(--ink-3);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.pt {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  translate: -4px -50%;
+  padding: 3px 4px 3px 0;
+  font-family: var(--f-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
+  white-space: nowrap;
+  z-index: 1;
+  transition: color 0.2s;
+}
+.pt[data-flip] {
+  flex-direction: row-reverse;
+  translate: calc(-100% + 4px) -50%;
+  padding: 3px 0 3px 4px;
+}
+.pt i {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  background: var(--ink);
+  transition: transform 0.35s var(--ease), background 0.2s;
+}
+.pt span {
+  padding: 1px 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.pt:hover {
+  color: var(--ink);
+  z-index: 3;
+}
+.pt[data-near] {
+  color: var(--ink);
+}
+.pt[data-near] i {
+  background: var(--signal);
+}
+.pt[data-sel] {
+  z-index: 4;
+}
+.pt[data-sel] i {
+  background: var(--signal);
+  transform: scale(1.6) rotate(45deg);
+}
+.pt[data-sel] span {
+  background: var(--ink);
+  color: var(--paper);
+}
+.readout {
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  color: var(--ink-3);
+  text-transform: none;
+  white-space: pre;
+}
+.axisX,
+.axisY {
+  position: absolute;
+  color: var(--ink-3);
+  text-transform: none;
+}
+.axisX {
+  right: 10px;
+  top: calc(50% + 6px);
+}
+.axisY {
+  left: calc(50% + 8px);
+  top: 8px;
+}
+.figcap {
+  margin-top: 12px;
+  text-transform: none;
+  color: var(--ink-2);
+  max-width: 70ch;
+}
+
+.side {
+  grid-column: 9 / span 4;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.detail {
+  min-height: 300px;
+  padding: 18px 0;
+  border-top: 1px solid var(--ink);
+}
+.name {
+  margin: 10px 0 12px;
+  font-weight: 700;
+  font-stretch: 115%;
+  font-size: clamp(2.2rem, 3.6vw, 3.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+.use {
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin-bottom: 22px;
+}
+.nn {
+  margin-top: 8px;
+}
+.nn li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 7px 0;
+  border-top: 1px solid var(--rule);
+  font-size: 15px;
+}
+.nn button {
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+.nn button:hover {
+  text-decoration-color: var(--signal);
+}
+
+.legend {
+  display: grid;
+  gap: 18px;
+}
+.group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+.chip {
+  font-size: 13px;
+  padding: 4px 9px;
+  border: 1px solid var(--rule);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.chip:hover {
+  border-color: var(--ink);
+}
+.chip[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+@media (max-width: 1000px) {
+  .plotCol,
+  .side {
+    grid-column: 1 / span 12;
+  }
+  .side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gutter);
+  }
+}
+@media (max-width: 699px) {
+  .plot {
+    aspect-ratio: 1 / 1.05;
+  }
+  .pt {
+    font-size: 9.5px;
+    gap: 3px;
+  }
+  .pt i {
+    width: 6px;
+    height: 6px;
+  }
+  /* on phones only the selected point and its neighbours keep labels */
+  .pt span {
+    display: none;
+  }
+  .pt[data-sel] span,
+  .pt[data-near] span {
+    display: inline;
+  }
+  .pt {
+    padding: 8px;
+    translate: -11px -50%;
+  }
+  .pt[data-flip] {
+    translate: calc(-100% + 11px) -50%;
+  }
+  .cluster {
+    font-size: 0.85rem;
+  }
+  .readout {
+    display: none;
+  }
+  .side {
+    grid-template-columns: 1fr;
+  }
+  .detail {
+    min-height: 0;
+  }
+}

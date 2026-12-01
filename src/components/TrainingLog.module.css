@@ -1,0 +1,139 @@
+.chartCol {
+  grid-column: 1 / span 5;
+}
+.chart {
+  position: sticky;
+  top: 48px;
+}
+.chart svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.chart figcaption {
+  margin-top: 12px;
+  text-transform: none;
+  color: var(--ink-2);
+}
+.gridline {
+  stroke: var(--rule-2);
+  stroke-width: 1;
+}
+.axis {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.ghost {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+.loss {
+  fill: none;
+  stroke: var(--signal);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.drop {
+  stroke: var(--ink-3);
+  stroke-width: 0.75;
+  stroke-dasharray: 2 3;
+}
+.ckpt {
+  fill: var(--ink);
+}
+.ckptOpen {
+  fill: var(--paper);
+  stroke: var(--signal);
+  stroke-width: 1.5;
+}
+.ckptLabel,
+.axisLabel {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  fill: var(--ink-2);
+}
+
+.logCol {
+  grid-column: 7 / span 6;
+  display: grid;
+  gap: clamp(56px, 6vw, 88px);
+}
+.gHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--ink);
+  font-weight: 700;
+  font-stretch: 115%;
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+  letter-spacing: -0.035em;
+}
+.entry {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  column-gap: 16px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.3s;
+}
+.ep {
+  color: var(--ink-3);
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.topic {
+  font-weight: 560;
+  font-size: 1.12rem;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+.note {
+  font-size: 1.08rem;
+  color: var(--ink-2);
+  line-height: 1.3;
+}
+.detail {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.status {
+  padding: 3px 7px;
+  border: 1px solid var(--rule);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.status[data-running] {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+@media (max-width: 1000px) {
+  .chartCol,
+  .logCol {
+    grid-column: 1 / span 12;
+  }
+  .chartCol {
+    margin-bottom: 56px;
+  }
+  .chart {
+    position: static;
+    max-width: 560px;
+  }
+}
+@media (max-width: 599px) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 6px;
+  }
+  .ep {
+    grid-column: 1 / -1;
+  }
+}
