@@ -125,16 +125,16 @@ export const profile = {
       problem:
         "Multi-agent LLM systems get stuck — reasoning loops, tool-retry loops, deadlocks between agents — and either fail or keep burning tokens without making progress.",
       approach:
-        "A guard layer around multi-agent LangGraph systems that watches the run for stuck states. When one is found it rolls back to the last good checkpoint and applies a fix, so the run continues instead of failing. Detection works across many agents, not just pairs, backed by a small ML stuck-detector trained on our own agent traces.",
+        "A guard layer around multi-agent LangGraph systems. It records every step of the run and checks it for loops, tool retry loops and deadlocks. When it finds one, it rolls the run back to the last checkpoint that made progress, applies a fix, and resumes, so the run continues instead of failing. A small ML stuck-detector trained on our own agent traces is planned next.",
       features: [
-        "Detects reasoning loops, tool-retry loops and inter-agent deadlocks",
-        "Rolls back to the last good checkpoint and applies a fix",
-        "Multi-agent detection, not just agent pairs",
-        "ML stuck-detector trained on our own agent traces",
+        "Records every step of a LangGraph run",
+        "Detects loops, tool retry loops and deadlocks",
+        "Rolls back to the last checkpoint that made progress, applies a fix, resumes",
+        "Planned: ML stuck-detector trained on our own agent traces",
       ],
       stack: ["LangGraph", "Python", "Checkpointing", "ML classifier"],
       pipeline: ["Agent run", "Trace monitor", "Stuck detector", "Rollback", "Apply fix", "Resume run"],
-      credit: "Supervised by Dr. Khalid Iqbal · team of 2 · 2026 — 2027",
+      credit: "With Haider Zahoor · supervised by Dr. Khalid Iqbal Khattak · 2026–2027",
     },
     {
       id: "axiom",
