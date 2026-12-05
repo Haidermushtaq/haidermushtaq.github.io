@@ -139,21 +139,21 @@ export const profile = {
     {
       id: "axiom",
       title: "AXIOM",
-      tagline: "A self-governing, five-agent enterprise decision system",
+      tagline: "Three agents propose, a Governor decides, an Auditor scores",
       year: "2026",
       context: "lablab.ai AI Agent Olympics · Milan AI Week",
       problem:
         "Multi-agent systems drift: one weak agent quietly degrades every decision downstream, and nobody notices until the output is wrong.",
       approach:
-        "Five specialised agents — Revenue, Risk, Execute, Governor and a Sentinel/Auditor — orchestrated as a LangGraph state machine on Gemini 2.5 Flash. The Sentinel scores every agent 0–100 after each run and rewrites the system prompt of any agent scoring below 60, closing a self-improvement loop.",
+        "Five agents on Gemini 2.5 Flash, run as a LangGraph pipeline. Three of them (Sales, Finance, Operations) each propose an action. A Governor weighs the proposals against a company constitution and makes a binding decision. An Auditor scores the three proposing agents 0–100. Any agent below 60 can have its system prompt rewritten, and later runs use the new prompt. The UI shows them as Revenue, Risk, Execute, AXIOM Core and Sentinel.",
       features: [
-        "Governor agent arbitrates between revenue and risk proposals",
-        "Sentinel audit scores every agent 0–100 per decision",
-        "Automatic system-prompt rewriting below a 60-point threshold",
-        "Deployed on a Vultr instance in Milan behind Nginx + systemd",
+        "Governor picks between the Sales, Finance and Operations proposals, or a hybrid",
+        "Auditor scores each proposing agent 0–100 per decision",
+        "System-prompt rewrite for agents below 60, with every version saved",
+        "Was deployed on Vultr behind Nginx + systemd (demo now offline)",
       ],
       stack: ["LangGraph", "Gemini 2.5 Flash", "FastAPI", "React", "Vultr", "Nginx", "systemd"],
-      pipeline: ["Signal", "Revenue", "Risk", "Governor", "Execute", "Sentinel", "Prompt rewrite"],
+      pipeline: ["Scenario", "Sales", "Finance", "Operations", "Governor", "Auditor", "Prompt rewrite"],
       result: { label: "rewrite threshold", value: "< 60 / 100" },
       credit: "Built with teammate Amman Khan · May 2026",
       github: "https://github.com/Haidermushtaq/axiom",
