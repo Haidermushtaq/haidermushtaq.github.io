@@ -95,7 +95,7 @@ function Row({ p, n, open, onToggle }: { p: Project; n: number; open: boolean; o
               </div>
 
               <div className={s.visual}>
-                <p className="mono muted">Fig. {n} — system pipeline</p>
+                <p className="mono muted">Fig. {n}: system pipeline</p>
                 <Pipeline steps={p.pipeline} id={p.id} />
 
                 {p.result && (

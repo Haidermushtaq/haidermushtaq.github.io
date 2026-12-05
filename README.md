@@ -1,4 +1,4 @@
-# Haider Mushtaq — portfolio
+# Haider Mushtaq: portfolio
 
 A single-page portfolio styled as an AI lab notebook. Each section is a numbered entry (§00–§05) on a 12-column Swiss grid.
 

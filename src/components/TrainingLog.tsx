@@ -77,7 +77,7 @@ export function TrainingLog() {
               </text>
             </svg>
             <figcaption className="mono">
-              <span className="signal">Fig. 4</span> — loss going down, one checkpoint at a time.
+              <span className="signal">Fig. 4</span>: loss going down, one checkpoint at a time.
             </figcaption>
           </figure>
         </div>

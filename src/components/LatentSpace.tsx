@@ -170,7 +170,7 @@ export function LatentSpace() {
             </span>
           </div>
           <p className={`${s.figcap} mono`}>
-            <span className="signal">Fig. 3</span> — my toolkit as a 2-D embedding. Distance ≈ how often these
+            <span className="signal">Fig. 3</span>: my toolkit as a 2-D embedding. Distance ≈ how often these
             tools meet in my work. Placed by hand, not computed.
           </p>
         </div>

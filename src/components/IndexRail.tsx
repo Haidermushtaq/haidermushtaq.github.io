@@ -51,7 +51,7 @@ export function IndexRail() {
 
   return (
     <nav className={s.rail} aria-label="Sections">
-      <a href="#prompt" className={s.mark} aria-label={`${profile.name} — back to top`}>
+      <a href="#prompt" className={s.mark} aria-label={`${profile.name}, back to top`}>
         {profile.initials}
       </a>
 

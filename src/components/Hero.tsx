@@ -157,13 +157,13 @@ export function Hero() {
 
       <div className={`${s.caption} mono`}>
         <span>
-          <span className="signal">Fig. 0</span> — this sentence as a model sees it: {tokens.length} tokens.{" "}
+          <span className="signal">Fig. 0</span>: this sentence as a model sees it: {tokens.length} tokens.{" "}
           <span className={s.hint}>Hover a token to see where it attends.</span>
         </span>
         <button type="button" className={s.stepBtn} onClick={step}>
-          {active === null ? "Inspect attention" : `Token ${active + 1}/${tokens.length} — next`} →
+          {active === null ? "Inspect attention" : `Token ${active + 1}/${tokens.length}, next`} →
         </button>
-        <span className={s.disclaim}>Toy weights for illustration — not a trained model.</span>
+        <span className={s.disclaim}>Toy weights for illustration, not a trained model.</span>
       </div>
 
       <div className={`${s.meta} grid`}>

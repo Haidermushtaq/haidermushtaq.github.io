@@ -22,17 +22,17 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
-const description = `${profile.name} — ${profile.title}. ${profile.intro}`;
+const description = `${profile.name}, ${profile.title}. ${profile.intro}`;
 
 export const metadata: Metadata = {
   ...(profile.siteUrl ? { metadataBase: new URL(profile.siteUrl) } : {}),
-  title: `${profile.name} — ${profile.title}`,
+  title: `${profile.name} | ${profile.title}`,
   description,
   keywords: profile.about.keywords,
   authors: [{ name: profile.name }],
   openGraph: {
     type: "profile",
-    title: `${profile.name} — ${profile.title}`,
+    title: `${profile.name} | ${profile.title}`,
     description,
     ...(profile.siteUrl ? { url: profile.siteUrl } : {}),
   },

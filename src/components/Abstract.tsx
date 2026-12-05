@@ -33,7 +33,7 @@ export function Abstract() {
               </div>
             )}
             <figcaption className="mono">
-              <span className="signal">Fig. 1</span> — {name}
+              <span className="signal">Fig. 1</span>: {name}
               <span className="muted"> · {profile.location}</span>
             </figcaption>
           </Reveal>

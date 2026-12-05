@@ -51,7 +51,7 @@ export interface LogEntry {
 export const profile = {
   name: "Haider Mushtaq",
   initials: "HM",
-  title: "AI Developer — agentic systems",
+  title: "AI Developer, agentic systems",
   location: "Pakistan",
   availability: "Open to AI roles & remote work",
   /** Your deployed URL (used for SEO / sitemap). Leave "" until you deploy. */
@@ -61,14 +61,14 @@ export const profile = {
    * Hero sentence, written as tokens. "|" marks a token boundary,
    * a leading space belongs to the token (like a real BPE tokenizer).
    */
-  headline: "I| build| agents| that| ret|rieve|,| reason|,| act| —| and| re|cover|.",
+  headline: "I| build| agents| that| ret|rieve|,| reason|,| act|,| and| re|cover|.",
 
   intro:
-    "Final-year AI student building multi-agent systems with LangGraph, LangChain and MCP — and the guard rails that keep them from looping, stalling or failing silently.",
+    "Final-year AI student building multi-agent systems with LangGraph, LangChain and MCP, and the guard rails that keep them from looping, stalling or failing silently.",
 
   currently: [
-    "TraceRepair — final year project",
-    "BS Artificial Intelligence — 7th semester",
+    "TraceRepair: final year project",
+    "BS Artificial Intelligence, 7th semester",
     "Google AI Professional Certificate",
   ],
 
@@ -78,22 +78,22 @@ export const profile = {
   education: {
     degree: "BS Artificial Intelligence",
     school: "COMSATS University Islamabad, Wah Campus",
-    detail: "2023 — 2027 (expected) · 7th semester",
+    detail: "2023–2027 (expected) · 7th semester",
     coursework:
       "Machine Learning, Deep Learning, Artificial Intelligence, Computer Vision, Agent-Based Modelling, DSA, Design & Analysis of Algorithms, HCI",
   },
 
   about: {
-    lead: "I build AI systems that do more than answer — agents that plan, retrieve evidence, call tools, check each other's work and act.",
+    lead: "I build AI systems that do more than answer. They plan, retrieve evidence, call tools, check each other's work and act.",
     paragraphs: [
       "I'm a final-year Artificial Intelligence student at COMSATS University Islamabad (Wah Campus), and most of what I build sits where language models meet real workflows: multi-agent orchestration with LangGraph and CrewAI, retrieval pipelines with hybrid BM25 + embedding search, and MCP servers that give agents typed access to tools and data.",
-      "My final year project, TraceRepair, starts from an uncomfortable fact: multi-agent systems get stuck — in reasoning loops, tool-retry loops, deadlocks — and quietly burn tokens. TraceRepair watches the run, rolls back to the last good checkpoint and repairs it so the system keeps going.",
-      "I came to agents through the fundamentals — training and benchmarking CNNs, writing OpenCV pipelines by hand, measuring how a single image filter can move accuracy by twenty points. That habit stuck: I'd rather understand why a system behaves the way it does than wire an API and hope.",
-      "Outside coursework I freelance — Shopify development and automation for clients in the US and UK — which keeps me honest about shipping things that real people use.",
+      "My final year project, TraceRepair, starts from an uncomfortable fact: multi-agent systems get stuck in reasoning loops, tool retry loops and deadlocks, and quietly burn tokens. TraceRepair watches the run, rolls back to the last checkpoint that made progress, applies a fix and resumes, so the system keeps going.",
+      "I came to agents through the fundamentals: training and benchmarking CNNs, writing OpenCV pipelines by hand, measuring how a single image filter can move accuracy by twenty points. That habit stuck: I'd rather understand why a system behaves the way it does than wire an API and hope.",
+      "Outside coursework I freelance, doing Shopify development and automation for clients in the US and UK. That keeps me honest about shipping things that real people use.",
     ],
     principles: [
       "Understand the mechanism before reaching for the abstraction.",
-      "Evidence before eloquence — retrieve, then generate.",
+      "Evidence before eloquence: retrieve, then generate.",
       "Agents need auditors. Measure every step, then let the system repair itself.",
     ],
     keywords: [
@@ -123,7 +123,7 @@ export const profile = {
       year: "2026",
       context: "Final Year Project · in progress",
       problem:
-        "Multi-agent LLM systems get stuck — reasoning loops, tool-retry loops, deadlocks between agents — and either fail or keep burning tokens without making progress.",
+        "Multi-agent LLM systems get stuck in reasoning loops, tool retry loops and deadlocks between agents. They either fail or keep burning tokens without making progress.",
       approach:
         "A guard layer around multi-agent LangGraph systems. It records every step of the run and checks it for loops, tool retry loops and deadlocks. When it finds one, it rolls the run back to the last checkpoint that made progress, applies a fix, and resumes, so the run continues instead of failing. A small ML stuck-detector trained on our own agent traces is planned next.",
       features: [
@@ -189,7 +189,7 @@ export const profile = {
       problem:
         "Fixed or random irrigation wastes water and still leaves stressed patches, because it never looks at the plants.",
       approach:
-        "An OpenCV pipeline scores leaf stress 0–100 from PlantVillage images using blur, HSV analysis, edges, morphology and lesion detection. Those scores drive irrigation agents in a NetLogo farm simulation, combined with a simulated soil-moisture sensor — and overwatering is penalised.",
+        "An OpenCV pipeline scores leaf stress 0–100 from PlantVillage images using blur, HSV analysis, edges, morphology and lesion detection. Those scores drive irrigation agents in a NetLogo farm simulation, combined with a simulated soil-moisture sensor, and overwatering is penalised.",
       features: [
         "Hand-built leaf-stress scoring (blur, HSV, edges, morphology, lesions)",
         "Smart vs random irrigation agents in NetLogo",
@@ -207,7 +207,7 @@ export const profile = {
       year: "2026",
       context: "Computer Vision labs",
       problem:
-        "Which pretrained architecture actually transfers best to 9-class skin cancer images — and how fragile is it to preprocessing?",
+        "Which pretrained architecture actually transfers best to 9-class skin cancer images, and how fragile is it to preprocessing?",
       approach:
         "Benchmarked 8 transfer-learning CNNs (AlexNet, VGG, ResNet, DenseNet, EfficientNet families) on ISIC 9-class data, then studied how Gaussian, median, sharpening and Sobel filters on HAM10000 change accuracy. Added Canny-based lesion boundary detection and CNN feature visualisation.",
       features: [
@@ -228,7 +228,7 @@ export const profile = {
       year: "2026",
       context: "Internship at SAUFIK · v1.0.0 released",
       problem:
-        "Small teams need shared tasks, roles and chat in one place — with access rules enforced by the database, not the client.",
+        "Small teams need shared tasks, roles and chat in one place, with access rules enforced by the database, not the client.",
       approach:
         "Flutter app on Supabase. I designed the Postgres schema with Row Level Security policies, a security-definer role check, and a signup trigger that creates user profiles automatically; Supabase Realtime drives live notifications and team chat.",
       features: [
@@ -239,7 +239,7 @@ export const profile = {
       ],
       stack: ["Flutter", "Dart", "Supabase", "Postgres RLS", "Realtime"],
       pipeline: ["Flutter UI", "Supabase Auth", "RLS policies", "Postgres", "Realtime", "Notifications"],
-      credit: "App development internship at SAUFIK, Jul — Aug 2026 · v1.0.0 with APK on GitHub",
+      credit: "App development internship at SAUFIK, Jul–Aug 2026 · v1.0.0 with APK on GitHub",
       github: "https://github.com/Haidermushtaq/taskly",
     },
     {
@@ -268,7 +268,7 @@ export const profile = {
       tagline: "Group expense splitter with realtime shared balances",
       year: "2026",
       context: "Coursework · HCI",
-      problem: "Splitting shared expenses with friends — including people who don't have the app.",
+      problem: "Splitting shared expenses with friends, including people who don't have the app.",
       approach:
         "Flutter + Supabase app with groups, custom splits that include guests, realtime shared expenses and payment reminders. Designed first as a Figma prototype for an HCI course.",
       features: [
@@ -304,7 +304,7 @@ export const profile = {
 
   stack: [
     // agents & orchestration
-    { name: "LangGraph", cluster: "agents", use: "Stateful multi-agent graphs — AXIOM runs on it; TraceRepair guards it." },
+    { name: "LangGraph", cluster: "agents", use: "Stateful multi-agent graphs. AXIOM runs on it and TraceRepair guards it." },
     { name: "LangChain", cluster: "agents", use: "Chains, retrievers and tool wrappers for RAG apps." },
     { name: "CrewAI", cluster: "agents", use: "Role-based agent crews." },
     { name: "MCP", cluster: "agents", use: "Building MCP servers with the Python SDK to expose tools to agents." },
@@ -330,7 +330,7 @@ export const profile = {
     { name: "SQL", cluster: "languages", use: "Postgres schemas, RLS policies, functions." },
     { name: "Dart", cluster: "languages", use: "Flutter apps." },
     // product & infra
-    { name: "FastAPI", cluster: "product", use: "Python backends — AXIOM and RidePool." },
+    { name: "FastAPI", cluster: "product", use: "Python backends for AXIOM and RidePool." },
     { name: "Supabase", cluster: "product", use: "Postgres, RLS, Realtime and Auth." },
     { name: "Flutter", cluster: "product", use: "Cross-platform apps (foundational)." },
     { name: "Shopify API", cluster: "product", use: "Themes and the GraphQL Admin API." },
@@ -344,14 +344,14 @@ export const profile = {
     {
       role: "Freelance Shopify developer & social media manager",
       org: "Reigning Pages (US bookstore) · Firefly Aesthetics (UK clinic) · remote",
-      period: "2025 — now",
+      period: "2025 to now",
       note: "Cover-automation pipeline for 1,370+ products, theme and CSS work, catalogue changes including the switch to UK editions; website build and social media for Firefly. Shopify builds and logo design on Fiverr.",
     },
     {
       role: "App development intern",
       org: "SAUFIK, Islamabad · hybrid",
-      period: "Jul — Aug 2026",
-      note: "Built and released Taskly v1.0.0 — Flutter + Supabase with RLS, Realtime chat and OTP reset.",
+      period: "Jul–Aug 2026",
+      note: "Built and released Taskly v1.0.0: Flutter + Supabase with RLS, Realtime chat and OTP reset.",
     },
   ],
 
@@ -367,8 +367,8 @@ export const profile = {
   learning: [
     { topic: "MCP servers", status: "building", note: "Typed tools and resources for agents with the Python SDK." },
     { topic: "Agent-to-agent protocols", status: "exploring", note: "A2A and how independent agents negotiate tasks." },
-    { topic: "Self-healing agents", status: "building", note: "Stuck-state detection, checkpoint rollback and repair — TraceRepair." },
-    { topic: "Local LLMs", status: "exploring", note: "Qwen 2.5 and GLM-4 on Ollama — what fits on a laptop." },
+    { topic: "Self-healing agents", status: "building", note: "Stuck-state detection, checkpoint rollback and repair in TraceRepair." },
+    { topic: "Local LLMs", status: "exploring", note: "Qwen 2.5 and GLM-4 on Ollama, and what fits on a laptop." },
     { topic: "Hybrid retrieval", status: "studying", note: "BM25 + dense retrieval, chunking and evaluation." },
     { topic: "Multimodal models", status: "studying", note: "Where vision encoders meet language models." },
   ] satisfies LogEntry[],
