@@ -285,7 +285,7 @@ export const profile = {
       id: "ridepool",
       title: "RidePool",
       tagline: "Dynamic ride-pooling optimisation with a live algorithm visualiser",
-      year: "—",
+      year: "2026",
       context: "Coursework · Design & Analysis of Algorithms",
       problem: "Matching riders into shared trips and ordering the stops so every pool takes the shortest route.",
       approach:
